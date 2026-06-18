@@ -1,0 +1,59 @@
+.component.potentiometer {
+  width: 110px;
+  height: 140px;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+  cursor: grab;
+  user-select: none;
+}
+
+.component.potentiometer .pot-body {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #6fa0d8;
+  border: 6px solid #3b6fb0;
+  box-shadow: inset 0 0 0 6px #2b3f50;
+}
+
+.component.potentiometer .pot-knob {
+  position: absolute;
+  width: 12px;
+  height: 45px;
+  background: #102535;
+  border-radius: 6px;
+  top: 50%;
+  left: 50%;
+  transform-origin: bottom center;
+  transform: translate(-50%, -100%) rotate(-40deg);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+
+  transition: transform 0.1s linear;
+}
+
+.component.potentiometer .pins {
+  display: flex;
+  justify-content: space-between;
+  margin-top: -18px;
+  padding: 0 10px;
+}
+
+.component.potentiometer .pin {
+  width: 8px;
+  height: 35px;
+  background: #717983;
+  border-radius: 8px;
+}
+
+.component.potentiometer .pot-value {
+  position: absolute;
+  bottom: 120px;
+  font-size: 12px;
+  text-align: center;
+  width: 100%;
+  font-weight: bold;
+  color: #102535;
+}

@@ -1,0 +1,81 @@
+.component.buzzer {
+  width: 90px;
+  height: 110px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+
+.buzzer-body {
+  width: 100px;
+  height: 100px;
+  background: #1c1c1c;
+  border-radius: 50%;
+  position: relative;
+}
+
+
+.buzzer-hole {
+  width: 20px;
+  height: 20px;
+  background: #adac61;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 40%;
+  transform: translateX(-50%);
+  transform: translateY(-50%);
+}
+
+
+.buzzer-pins {
+  display: flex;
+  margin-left: 8px;
+  margin-top: -13px;
+}
+
+.pin.power {
+  width: 6px;
+  height: 30px;
+  font-size: 10px;
+  text-align: center;
+  line-height: 30px;
+  background: #9e9e9e;
+  color: #000;
+  border-radius: 4px;
+}
+
+
+
+.component.buzzer .buzzer-body{
+  animation: none;
+}
+
+.component.buzzer.on .buzzer-body{
+  animation: buzz 0.15s infinite;
+}
+
+@keyframes buzz{
+
+  0%{
+    transform: translateX(0);
+  }
+
+  25%{
+    transform: translateX(-2px);
+  }
+
+  50%{
+    transform: translateX(2px);
+  }
+
+  75%{
+    transform: translateX(-2px);
+  }
+
+  100%{
+    transform: translateX(0);
+  }
+
+}

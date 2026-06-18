@@ -1,0 +1,157 @@
+.component.dc-motor {
+  width: 130px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.motor-body {
+  position: relative;
+  width: 114px;
+  height: 90px;
+  margin: 0 auto;
+  background: #d9d9d9;
+  border-radius: 35px 35px 25px 25px;
+}
+
+.motor-hole {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: #6d6d6d;
+  border-radius: 50%;
+}
+
+.motor-hole.top {
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.motor-hole.left {
+  top: 38px;
+  left: 22px;
+}
+
+.motor-hole.right {
+  top: 38px;
+  right: 22px;
+}
+
+.motor-gear {
+  position: absolute;
+  top: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 36px;
+  height: 36px;
+  background: #d1ab38;
+  border-radius: 50%;
+}
+
+.gear-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background: #f4c430;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.motor-terminals {
+  position: absolute;
+  display: flex;
+  gap: 20px;
+  bottom: -15px;
+  left: 38px;
+}
+
+.component.dc-motor .pin {
+  width: 8px;
+  height: 16px;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: center;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+.component.dc-motor .pin.minus-motor {
+  background: #1c1c1c;
+  color: white;
+}
+
+.component.dc-motor .pin.plus-motor {
+  background: #d32f2f;
+  color: white;
+}
+
+
+
+.motor-gear{
+
+  transition:
+    transform .2s linear;
+
+}
+
+
+.component.dc-motor.active
+.motor-gear{
+
+  animation:
+    spinMotor .7s linear infinite;
+
+}
+
+
+.blade{
+
+  position: absolute;
+
+  background: #ffe082;
+
+  border-radius: 4px;
+
+}
+
+
+.blade1{
+
+  width: 24px;
+  height: 6px;
+
+  top: 15px;
+  left: 6px;
+
+}
+
+
+.blade2{
+
+  width: 6px;
+  height: 24px;
+
+  top: 6px;
+  left: 15px;
+
+}
+
+
+@keyframes spinMotor{
+
+  from{
+    transform:
+      translateX(-50%)
+      rotate(0deg);
+  }
+
+  to{
+    transform:
+      translateX(-50%)
+      rotate(360deg);
+  }
+
+}

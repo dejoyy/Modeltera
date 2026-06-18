@@ -1,0 +1,90 @@
+
+.component.soil-sensor {
+  width: 90px;
+  border-radius: 10px;
+  padding: 6px;
+  color: #fff;
+}
+
+
+.soil-head {
+  background: #e74c3c;
+  border: 5px solid #c0392b;
+  border-radius: 14px;
+  padding: 3px;
+  margin-bottom: 6px;
+}
+
+.soil-title {
+  font-size: 10px;
+  text-align: center;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+
+.soil-pins {
+  display: flex;
+  justify-content: space-between;
+}
+
+.soil-pins .pin {
+  width: 32px;
+  height: 16px;
+  font-size: 9px;
+  line-height: 16px;
+  border-radius: 4px;
+  text-align: center;
+  cursor: crosshair;
+}
+
+.pin.powerhumidity {
+  background: #f1c40f;
+  color: #000;
+}
+
+.pin.gnd {
+  background: #2c3e50;
+}
+
+.pin.signal {
+  background: #27ae60;
+}
+
+
+.soil-probes {
+  display: flex;
+  justify-content: space-around;
+  margin-top: -10px;
+}
+
+.probe {
+  width: 22px;
+  height: 90px;
+  background: #ecf0f1;
+  border-radius: 0 0 14px 14px;
+}
+
+
+
+.humidity-value{
+
+  font-size: 11px;
+
+  text-align: center;
+
+  margin-bottom: 6px;
+
+  font-weight: 700;
+
+  color: #fff;
+
+  background:
+    rgba(255,255,255,.12);
+
+  border-radius: 6px;
+
+  padding: 3px;
+
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Онлайн-конструктор мікроконтролерів</title>
+  <link rel="icon" type="image/png" href="/teralogo.png">
+  <link rel="stylesheet" href="/style/main.min.css">
+</head>
+<body>
+
+<h2>Онлайн-конструктор мікроконтролерів</h2>
+
+<div class="panel">
+  
+  <button onclick="addComponent('arduino-uno')">Arduino Uno R3</button>
+
+  <button onclick="addComponent('resistor')">Resistor</button>
+  <button onclick="addComponent('breadboard')">Breadboard</button>
+
+  <button onclick="addComponent('button')">Button</button>
+  <button onclick="addComponent('toggle')">Toggle Switch</button>
+  <button onclick="addComponent('potentiometer')">Potentiometer</button>
+
+  <button onclick="addComponent('hc-sr04')">HC-SR04</button>
+  <button onclick="addComponent('ldr')">Photoresistor</button>
+  <button onclick="addComponent('temp')">Temperature Sensor</button>
+  <button onclick="addComponent('humidity')">Humidity Sensor</button>
+
+  <button onclick="addComponent('led')">LED</button>
+  <button onclick="addComponent('rgb-led')">RGB LED</button>
+  <button onclick="addComponent('buzzer')">Piezo Buzzer</button>
+  <button onclick="addComponent('servo')">Servo Motor</button>
+  <button onclick="addComponent('dc-motor')">DC Motor</button>
+
+</div>
+
+
+<div id="workspace" class="dropzone"></div>
+
+<div id="properties-panel" class="properties hidden">
+  <h3>Властивості</h3>
+  <div id="properties-content">
+    <p>Оберіть елемент</p>
+  </div>
+</div>
+
+
+<div class="controls">
+  <button id="run">Запустити симуляцію</button>
+</div>
+
+<div id="output"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/interactjs/dist/interact.min.js"></script>
+<script src="https://unpkg.com/jsplumb/dist/js/jsplumb.min.js"></script>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+.component.rgb-led {
+  width: 90px;
+  background: transparent;
+  border: none;
+  text-align: center;
+  z-index: 1;
+}
+
+
+.rgb-led-cap {
+  position: relative;
+  width: 36px;
+  height: 44px;
+  margin: 0 auto 6px;
+  border-radius: 18px 18px 10px 10px;
+  background: rgba(240, 240, 240, 0.55);
+  box-shadow:
+    inset -2px -2px 4px rgba(255,255,255,.7),
+    inset 2px 2px 6px rgba(0,0,0,.35),
+    0 4px 8px rgba(0,0,0,.3);
+}
+
+
+.rgb-wires {
+  position: absolute;
+  bottom: 6px;
+  left: 50%;
+  width: 28px;
+  height: 26px;
+  transform: translateX(-50%);
+}
+
+.rgb-wires span {
+  position: absolute;
+  width: 6px;
+  height: 30px;
+  background: #777;
+  border-radius: 2px;
+  bottom: 0;
+}
+
+
+.rgb-wires span:nth-child(1) { left: -12px; top: 28px;  transform: rotate(45deg); }
+.rgb-wires span:nth-child(2) { left: 0px; top: 31px; transform: rotate(0deg); }
+.rgb-wires span:nth-child(3) { left: 22px; top: 31px; transform: rotate(0deg); }
+.rgb-wires span:nth-child(4) { left: 34px; top: 28px; transform: rotate(-45deg); }
+
+
+.rgb-led-pins {
+  display: flex;
+  margin-top: 15px;
+}
+
+.rgb-led-pins .pin {
+  width: 6px;
+  height: 26px;
+  font-size: 7px;
+  border-radius: 3px;
+  background: #9e9e9e;
+  cursor: crosshair;
+  z-index: 1;
+}
+
+
+.pin.r { background: #e53935; }
+.pin.g { background: #43a047; }
+.pin.b { background: #1e88e5; }
+.pin.c { background: #777; }

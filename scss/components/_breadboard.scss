@@ -1,0 +1,82 @@
+.component.breadboard {
+  width: 486px;
+  background: #f8f8f8;
+  border-radius: 14px;
+  border: 2px solid #ccc;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.breadboard-rail {
+  display: flex;
+  gap: 5px;
+}
+
+.breadboard-rail.plus::before {
+  content: '+';
+  color: red;
+  font-weight: bold;
+  margin-right: 4px;
+}
+
+.breadboard-rail.minus::before {
+  content: '-';
+  color: blue;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+
+.breadboard-center{
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  padding-top: 11.5px;
+  padding-bottom: 12px;
+}
+
+.breadboard-row{
+  display:flex;
+  gap:5px;
+}
+
+
+.breadboard-hole {
+  width: 10px;
+  height: 10px;
+  background: #444;
+  border-radius: 50%;
+  cursor: crosshair;
+  pointer-events: auto;
+}
+
+.breadboard-rail.bottom-plus::before {
+  content: '+';
+  color: red;
+  font-weight: bold;
+  margin-right: 4px;
+}
+
+.breadboard-rail.bottom-minus::before {
+  content: '-';
+  color: blue;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.breadboard-rail.plus::after,
+.breadboard-rail.bottom-plus::after {
+  content: '+';
+  color: red;
+  font-weight: bold;
+  margin-left: 4px;
+}
+
+.breadboard-rail.minus::after,
+.breadboard-rail.bottom-minus::after {
+  content: '-';
+  color: blue;
+  font-weight: bold;
+  margin-left: 8px;
+}

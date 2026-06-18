@@ -1,0 +1,152 @@
+.component.hc-sr04 {
+  width: 180px;
+  height: 90px;
+  background: #1e3a5f;
+  border-radius: 10px;
+  padding: 8px;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,.3);
+}
+
+
+.hc-sr04-board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  z-index: 1;
+}
+
+
+.hc-sr04-top {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 4px 14px;
+}
+
+
+.hc-sr04-eye {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ccc 40%, #9e9e9e 55%, #555 70%);
+  box-shadow: inset 0 0 6px rgba(0,0,0,.6);
+}
+
+
+.hc-sr04-label {
+  font-size: 12px;
+  margin: 2px 0 4px;
+  letter-spacing: 1px;
+}
+
+
+.hc-sr04-pins {
+  display: flex;
+  gap: 6px;
+  margin-top: auto;
+}
+
+
+.hc-sr04 .pin {
+  width: 36px;
+  height: 16px;
+  font-size: 9px;
+  line-height: 16px;
+  text-align: center;
+  border-radius: 4px;
+  cursor: crosshair;
+}
+
+
+.hc-sr04 .pin.digital {
+  background: #263238;
+}
+
+
+.hc-sr04 .pin.powersensor {
+  background: #b71c1c;
+}
+
+
+.distance-text{ 
+  font-size: 12px;
+  color: #000000;
+  position: absolute;
+  bottom: 110px;
+}
+
+
+
+.hc-sr04-cone{
+
+  width: 290px;
+  height: 180px;
+
+  position: absolute;
+
+  left: 50%;
+  top: -200px;
+
+  transform: translateX(-50%);
+
+  background:
+    rgba(100,255,120,.08);
+
+  clip-path:
+  polygon(
+    15% 0,
+    85% 0,
+    60% 100%,
+    40% 100%
+  );
+
+   border-radius: 50% 50% 0 0;
+
+  pointer-events: none;
+
+  z-index: 1;
+  opacity: 0;
+transition: .2s;
+}
+
+.component.hc-sr04.active
+.hc-sr04-cone{
+
+  opacity: 1;
+
+}
+
+
+.ultra-object{
+
+  width: 28px;
+  height: 28px;
+
+  border-radius: 50%;
+
+  background: #42a5f5;
+
+  border:
+    3px solid #1565c0;
+
+  position: absolute;
+
+  left: 50%;
+  top: -90px;
+
+  transform: translateX(-50%);
+
+  cursor: grab;
+
+  z-index: 20;
+  opacity: 0;
+}
+
+.component.hc-sr04.active
+.ultra-object{
+
+  opacity: 1;
+
+}

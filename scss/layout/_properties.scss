@@ -1,0 +1,90 @@
+.properties {
+  position: absolute;
+  top: 80px;
+  right: 20px;
+  width: 260px;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+
+  &.hidden {
+    display: none;
+  }
+
+  h3 {
+    margin-top: 0;
+    font-size: 16px;
+  }
+}
+
+
+.properties {
+
+  position: absolute;
+
+  top: 80px;
+  right: 20px;
+
+  width: 260px;
+
+  background: white;
+
+  padding: 16px;
+
+  border-radius: 14px;
+
+  border: 1px solid rgba(0,0,0,.08);
+
+  box-shadow:
+    0 4px 18px rgba(0,0,0,.08);
+
+}
+
+
+.properties h4{
+
+  margin-top: 0;
+  margin-bottom: 10px;
+
+}
+
+
+.properties p{
+
+  line-height: 1.4;
+
+  color: #444;
+
+}
+
+
+.properties label{
+
+  display: block;
+
+  margin-top: 14px;
+
+  font-weight: 600;
+
+}
+
+
+.properties input,
+.properties select{
+
+  width: 100%;
+
+  margin-top: 6px;
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  border: 1px solid #ccc;
+
+  box-sizing: border-box;
+
+  background: white;
+
+}
